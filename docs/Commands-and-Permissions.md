@@ -1,0 +1,58 @@
+# Commands and permissions
+
+## Homes
+
+| Command | Description | Permission |
+| --- | --- | --- |
+| `/home`, `/homes` | Open your homes | `axiomessentials.homes.use` |
+| `/home <name>` | Teleport to a home | `axiomessentials.homes.teleport` |
+| `/sethome [name]` | Create or move a home | `axiomessentials.homes.set` |
+| `/home edit <home> icon [clear]` | Use the held item as icon, or restore the default | `axiomessentials.homes.edit.icon` |
+| `/home edit <home> name <text\|clear>` | Change the display name | `axiomessentials.homes.edit.name` |
+| `/home edit <home> style <MiniMessage\|clear>` | Change the [name style](Name-Styles.md) | `axiomessentials.homes.edit.style` |
+| `/homes manage <player>` | Open a player's homes | `axiomessentials.homes.manage` |
+
+## Warps
+
+| Command | Description | Permission |
+| --- | --- | --- |
+| `/warps` | Open the section selector | `axiomessentials.warps.use` |
+| `/warp`, `/warp server`, `/warp player` | Open a warp list; `/warp` alone opens server warps | `axiomessentials.warps.use` |
+| `/warp <name>` | Visit a server warp | `axiomessentials.warps.use` |
+| `/pwarp`, `/pwarp <name>` | Open player warps, or visit one | `axiomessentials.warps.use` |
+| `/mywarps` | Open your own warps (alias `/mywarp`) | `axiomessentials.warps.use` |
+| `/setpwarp <name>`, `/delpwarp <name>` | Create, move or delete your warp | `axiomessentials.warps.create` to create |
+| `/pwarp welcome <name> <text\|clear>` | Change the welcome message | Owner |
+| `/pwarp edit <name> icon [clear]` | Change the icon | `axiomessentials.warps.edit.icon` |
+| `/pwarp edit <name> name <text\|clear>` | Change the display name | `axiomessentials.warps.edit.name` |
+| `/pwarp edit <name> style <MiniMessage\|clear>` | Change the [name style](Name-Styles.md) | `axiomessentials.warps.edit.style` |
+| `/pwarp edit <name> cost <amount>` | Change the visit cost; `0` is free | `axiomessentials.warps.edit.cost` |
+| `/setwarp <name>`, `/delwarp <name>` | Create, move or delete a server warp | `axiomessentials.warps.manage` |
+| `/pwarp manage <player>` | Open a player's warps | `axiomessentials.warps.manage` |
+
+## Administration
+
+The short alias is `/aess`.
+
+| Command | Description | Permission |
+| --- | --- | --- |
+| `/axiomessentials help` | List commands | `axiomessentials.command` |
+| `/axiomessentials status` | Show Essentials and Core versions | `axiomessentials.command` |
+| `/axiomessentials reload` | Reload configuration, modules and menus | `axiomessentials.admin` |
+| `/axiomessentials menu [chest\|ui]` | Show or change your own menu mode | `axiomessentials.admin` |
+
+## Default permissions
+
+| Default | Permissions |
+| --- | --- |
+| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.warps.use`, `axiomessentials.warps.create` |
+| Operators | `axiomessentials.admin`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
+| Nobody | `axiomessentials.homes.edit.icon`, `axiomessentials.homes.edit.name`, `axiomessentials.warps.edit.icon`, `axiomessentials.warps.edit.name`, `axiomessentials.warps.edit.cost` |
+
+In the staff menus, `homes.manage` and `warps.manage` allow every edit without the single `edit` permissions.
+
+Permissions for limits are described in [Homes](Homes.md#limits) and [Warps](Warps.md#limits).
+
+## AXIOM menu
+
+The Essentials entry appears to players who can use homes or warps. Players open their own homes and the warp sections; staff with `manage` open the staff lists.
