@@ -6,7 +6,7 @@
 2. Copy `plugins/AxiomEssentials/`. With MySQL or MariaDB, also export the database.
 3. Replace the JAR files and start the server.
 
-Your settings are kept; missing ones are added. `language/fallback_en_us.yml` is restored at every startup, so translate the other language files instead. Data from older versions (Homes YAML files and a `data.db` in the plugin's main folder) is imported once and the originals are kept.
+Your settings are kept; missing ones are added. Data from older versions (Homes YAML files and a `data.db` in the plugin's main folder) is imported once and the originals are kept.
 
 ## Upgrade to 0.1.66
 
