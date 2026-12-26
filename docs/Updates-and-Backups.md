@@ -8,6 +8,14 @@
 
 Your settings are kept; missing ones are added. Data from older versions (Homes YAML files and a `data.db` in the plugin's main folder) is imported once and the originals are kept.
 
+## Upgrade to 0.1.71
+
+If another plugin already provides `/kit` or `/kits`, disable one of the two. In Essentials, use `commands/kit.yml` and `commands/kits.yml`. There are no kits until you [create one](Kits.md#create-a-kit).
+
+## Upgrade to 0.1.70
+
+All players can invite others to their homes. To prevent it, remove `axiomessentials.homes.invite`. A table for invites is added to the database at startup.
+
 ## Upgrade to 0.1.69
 
 1. If another plugin already provides `/rtp`, disable one of the two. In Essentials, use `commands/rtp.yml`.

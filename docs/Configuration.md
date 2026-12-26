@@ -5,12 +5,14 @@ Files are in `plugins/AxiomEssentials/`:
 | File | Contents |
 | --- | --- |
 | `config.yml` | Database, language, message prefix, plugin name, startup logging |
-| `modules.yml` | Turn Homes, Warps or Teleports on and off |
+| `modules.yml` | Turn Homes, Warps, Teleports or Kits on and off |
 | `modules/homes/config.yml` | Home limits, countdown, effects, disabled worlds |
 | `modules/warps/config.yml` | Sections, warp limits, countdown, effects, safe arrival, access per warp |
 | `modules/teleports/config.yml` | [Spawn, back, requests, random teleport](Teleports.md#settings), countdown and effects |
 | `modules/teleports/spawn.yml` | Position saved by `/setspawn` |
-| `modules/homes/menus/`, `modules/warps/menus/` | Menu layouts and icons |
+| `modules/kits/config.yml` | [Kit settings](Kits.md#settings) |
+| `modules/kits/kits.yml` | Kits created in game |
+| `modules/homes/menus/`, `modules/warps/menus/`, `modules/kits/menus/` | Menu layouts and icons |
 | `menus/appearance.yml` | Name Style menu |
 | `commands/` | Enable a command, change its aliases or permission |
 | `language/` | Messages in English and Italian |

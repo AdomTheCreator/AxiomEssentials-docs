@@ -12,6 +12,7 @@
 | `/back` has nowhere to go | Points expire after 10 minutes and are lost on restart. Death points need `axiomessentials.back.death`. |
 | A player does not accept requests | They used `/tptoggle` or do not have `axiomessentials.tpa.use`. |
 | `/rtp` finds no safe place | Try again. If it keeps failing, the world border may be closer than `rtp.min-radius`. |
+| A player cannot see a kit | They need `axiomessentials.kits.kit.<name>`, or the kit access must be set to everyone. See [Kits](Kits.md#who-can-claim). |
 | Respawning ignores the spawn | Use `/setspawn` first. A bed or respawn anchor comes first. |
 | "Storage busy; retry shortly." | An earlier change is still being saved. Try again after a moment. |
 | A list still shows old data after a change | Reopen the menu once the confirmation message appears. |

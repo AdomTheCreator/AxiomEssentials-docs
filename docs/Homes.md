@@ -17,6 +17,17 @@ Left-click a home to teleport, right-click it for its settings. In Dialog mode e
 
 Players only see the settings they are allowed to use. The same edits are available with `/home edit`.
 
+## Invites
+
+Invite players to a home so they can visit it:
+
+- `/home invite <home> <player>` lets an online player visit one of your homes. They get a message with a **Visit** button.
+- `/home uninvite <home> <player>` removes the invite. It also works when the player is offline.
+- `/home visit <player> <home>` takes you to a home you are invited to.
+- `/home invites` lists the homes you can visit and the players invited to yours.
+
+An invite lasts until you remove it or delete the home, and follows the home if you move it. Guests can only teleport: they cannot edit, move or delete the home.
+
 ## Teleport
 
 The countdown is 3 seconds by default. Moving, taking damage or starting another teleport cancels it.

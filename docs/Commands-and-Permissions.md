@@ -10,6 +10,10 @@
 | `/home edit <home> icon [clear]` | Use the held item as icon, or restore the default | `axiomessentials.homes.edit.icon` |
 | `/home edit <home> name <text\|clear>` | Change the display name | `axiomessentials.homes.edit.name` |
 | `/home edit <home> style <MiniMessage\|clear>` | Change the [name style](Name-Styles.md) | `axiomessentials.homes.edit.style` |
+| `/home invite <home> <player>` | Let a player [visit your home](Homes.md#invites) | `axiomessentials.homes.invite` |
+| `/home uninvite <home> <player>` | Remove an invite | `axiomessentials.homes.use` |
+| `/home visit <player> <home>` | Teleport to a home you are invited to | `axiomessentials.homes.teleport` |
+| `/home invites` | List your invites and guests | `axiomessentials.homes.use` |
 | `/homes manage <player>` | Open a player's homes | `axiomessentials.homes.manage` |
 
 ## Warps
@@ -44,6 +48,15 @@
 | `/tpdeny [player]` | Deny a request | `axiomessentials.tpa.use` |
 | `/tptoggle [tpa\|tpahere]` | Stop or allow all requests to you, or one kind | `axiomessentials.tpa.use` |
 | `/rtp` | Teleport to a random safe place | `axiomessentials.rtp.use` |
+| `/kit <name>` | Claim a [kit](Kits.md) | `axiomessentials.kits.use` and the kit's own permission |
+| `/kit`, `/kits` | Open your kits | `axiomessentials.kits.use` |
+| `/kit preview <name>` | Open the page of one kit | `axiomessentials.kits.use` and the kit's own permission |
+| `/kit create <name>` | Create a kit in a chest | `axiomessentials.kits.manage` |
+| `/kit edit <name>` | Edit or delete a kit | `axiomessentials.kits.manage` |
+| `/kit give <kit> <player>` | Give a kit for free | `axiomessentials.kits.manage` |
+| `/kit reset <kit> <player>` | Clear cooldown and claim count | `axiomessentials.kits.manage` |
+| `/kit level <kit> <player> <level>` | Set the kit level of a player | `axiomessentials.kits.manage` |
+| `/kit voucher <kit> <player> [amount]` | Give [vouchers](Kits.md#vouchers) | `axiomessentials.kits.manage` |
 
 ## Administration
 
@@ -60,8 +73,8 @@ The short alias is `/aess`.
 
 | Default | Permissions |
 | --- | --- |
-| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.warps.use`, `axiomessentials.warps.create`, `axiomessentials.spawn.use`, `axiomessentials.back.use`, `axiomessentials.tpa.use`, `axiomessentials.tpa.here`, `axiomessentials.rtp.use` |
-| Operators | `axiomessentials.admin`, `axiomessentials.spawn.set`, `axiomessentials.back.death`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
+| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.homes.invite`, `axiomessentials.warps.use`, `axiomessentials.warps.create`, `axiomessentials.spawn.use`, `axiomessentials.back.use`, `axiomessentials.tpa.use`, `axiomessentials.tpa.here`, `axiomessentials.rtp.use`, `axiomessentials.kits.use` |
+| Operators | `axiomessentials.admin`, `axiomessentials.spawn.set`, `axiomessentials.back.death`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.kits.manage`, `axiomessentials.kits.commands`, `axiomessentials.kits.kit.<name>`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
 | Nobody | `axiomessentials.homes.edit.icon`, `axiomessentials.homes.edit.name`, `axiomessentials.warps.edit.icon`, `axiomessentials.warps.edit.name`, `axiomessentials.warps.edit.cost` |
 
 In the staff menus, `homes.manage` and `warps.manage` allow every edit without the single `edit` permissions.
