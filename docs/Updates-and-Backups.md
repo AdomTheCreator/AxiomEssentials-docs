@@ -12,7 +12,7 @@ Your settings are kept; missing ones are added. Data from older versions (Homes 
 
 1. If another plugin already provides `/rtp`, disable one of the two. In Essentials, use `commands/rtp.yml`.
 2. Check the distances under `rtp` in `modules/teleports/config.yml`. All players can use `/rtp` unless you remove `axiomessentials.rtp.use`.
-3. Teleports now use animated particles. To keep the previous circle, set both `animation` settings to `RING`. See [teleport animations](Configuration.md#teleport-animations).
+3. Teleports now use animated particles. To keep the previous circle, set `animation.enabled: false` for the countdown and the arrival. See [teleport animations](Configuration.md#teleport-animations).
 
 ## Upgrade to 0.1.68
 

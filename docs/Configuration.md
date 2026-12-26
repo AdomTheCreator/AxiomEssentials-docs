@@ -42,12 +42,33 @@ Homes, Warps and Teleports have separate values.
 
 ## Teleport animations
 
-Particles move around the player during the countdown and again on arrival. Choose the shapes separately in the configuration of each module:
+Particles move around the player during the countdown and again on arrival. Homes, Warps and Teleports use the same settings, each in its own `config.yml`:
 
-- countdown: `visuals.teleport.particles.animation`, default `HELIX`
-- arrival: `visuals.teleport.arrival.particles.animation`, default `WAVE`
+```yaml
+visuals:
+  teleport:
+    particles:            # countdown
+      type: END_ROD
+      count: 8
+      radius: 0.55
+      height: 0.9
+      animation:
+        enabled: true
+        interval-ticks: 2
+        style: HELIX
+    arrival:
+      particles:          # arrival
+        type: END_ROD
+        count: 24
+        radius: 0.9
+        height: 0.9
+        animation:
+          enabled: true
+          interval-ticks: 2
+          style: WAVE
+```
 
-| Animation | Shape |
+| `animation.style` | Shape |
 | --- | --- |
 | `RING` | A flat circle that turns |
 | `HELIX` | Two strands that climb around the player |
@@ -57,15 +78,16 @@ Particles move around the player during the countdown and again on arrival. Choo
 
 ![The five animations at the start, middle and end of the countdown and on arrival](images/teleport-animations.png)
 
-| Setting, next to `animation` | Meaning |
+| Setting | Meaning |
 | --- | --- |
 | `type` | Minecraft particle, such as `END_ROD` or `PORTAL`. Particles that need extra data are not shown |
 | `count` | Particles in each frame, up to 64 in the countdown and 128 on arrival |
 | `radius` | Size of the shape in blocks |
 | `height` | Center of the shape above the feet |
-| `interval-ticks` | Ticks between frames, countdown only |
+| `animation.enabled` | `false` shows a plain circle |
+| `animation.interval-ticks` | Ticks between frames |
 
-Set `visuals.teleport.particles.enabled: false` to hide the countdown particles, or `visuals.teleport.enabled: false` to turn off all teleport effects. To get the previous look back, set both animations to `RING`.
+Set `visuals.teleport.particles.enabled: false` to hide the countdown particles, or `visuals.teleport.enabled: false` to turn off all teleport effects. The departure and arrival sounds are `visuals.sounds.teleport` and `visuals.sounds.teleport-arrive`.
 
 ## Menu mode
 
