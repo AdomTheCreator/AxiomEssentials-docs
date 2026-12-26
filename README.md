@@ -1,10 +1,10 @@
 # AxiomEssentials documentation
 
-**[Read the AxiomEssentials Wiki](https://github.com/AdomTheCreator/AxiomEssentials-docs/wiki)** — installation, homes, warps, teleports, kits and server administration.
+**[Read the AxiomEssentials Wiki](https://github.com/AdomTheCreator/AxiomEssentials-docs/wiki)** — installation, homes, warps, teleports, kits, flight, AFK and server administration.
 
-Homes, warps, spawn, back, teleport requests, random teleport and kits for Minecraft Paper. AxiomEssentials is part of the **Axiom** suite and requires AxiomCore.
+Homes, warps, spawn, back, teleport requests, random teleport, kits, flight and AFK for Minecraft Paper. AxiomEssentials is part of the **Axiom** suite and requires AxiomCore.
 
-This public repository contains documentation only. Plugin source code and JAR files remain private; no plugin download is published here. Current documentation targets **0.1.72-SNAPSHOT**, Paper 26.3 and Java 25.
+This public repository contains documentation only. Plugin source code and JAR files remain private; no plugin download is published here. Current documentation targets **0.1.73-SNAPSHOT**, Paper 26.3 and Java 25.
 
 ## Read the guides
 
@@ -15,6 +15,9 @@ This public repository contains documentation only. Plugin source code and JAR f
 - [Warps](docs/Warps.md)
 - [Spawn, Back, Requests and Random Teleport](docs/Teleports.md)
 - [Kits](docs/Kits.md)
+- [Flight](docs/Flight.md)
+- [Healing](docs/Players.md)
+- [AFK](docs/AFK.md)
 - [Name Styles](docs/Name-Styles.md)
 - [Configuration](docs/Configuration.md)
 - [Updates and Backups](docs/Updates-and-Backups.md)

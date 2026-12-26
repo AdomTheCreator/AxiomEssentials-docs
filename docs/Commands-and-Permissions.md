@@ -57,6 +57,21 @@
 | `/kit reset <kit> <player>` | Clear cooldown and claim count | `axiomessentials.kits.manage` |
 | `/kit level <kit> <player> <level>` | Set the kit level of a player | `axiomessentials.kits.manage` |
 | `/kit voucher <kit> <player> [amount]` | Give [vouchers](Kits.md#vouchers) | `axiomessentials.kits.manage` |
+| `/fly`, `/fly time` | [Fly with flight time](Flight.md); `axiomessentials.fly.use` flies for free | `axiomessentials.fly.time` |
+| `/fly pay <player> <time>`, `/fly shop`, `/fly trails` | Send time, buy it, choose a trail | `axiomessentials.fly.pay`, `axiomessentials.fly.shop`, `axiomessentials.fly.trails` |
+| `/flyspeed [1-10]` | Flight speed | `axiomessentials.fly.speed` |
+| `/fly <player>`, `/flyspeed <player> <1-10>` | Flight and speed of a player | `axiomessentials.fly.others`, `axiomessentials.fly.speed.others` |
+| `/fly give`, `take`, `set`, `giveall`, `/fly time <player>` | Flight time of players | `axiomessentials.fly.manage` |
+| `/heal`, `/feed` | [Heal or feed yourself](Players.md) | `axiomessentials.heal.use`, `axiomessentials.feed.use` |
+| `/heal <player>`, `/feed <player>` | Do it for a player | `axiomessentials.heal.others`, `axiomessentials.feed.others` |
+| `/afk`, `/afk time` | Mark yourself as [AFK](AFK.md) or back, see your total time | `axiomessentials.afk.use` |
+| `/afk top [page]` | Longest AFK times | `axiomessentials.afk.top` |
+| `/afk particles` | Choose your AFK particles, shape, color and effects | `axiomessentials.afk.particles`, and [one for each choice](AFK.md#effects) |
+| `/afk time <player>`, `/afk info <player>` | AFK times of a player | `axiomessentials.afk.info` |
+| `/afk toggle <player>` | Mark another player as AFK or back | `axiomessentials.afk.others` |
+| `/afk gui` | AFK players and staff actions | `axiomessentials.afk.staff` |
+| `/afk zone ...` | Manage [AFK zones](AFK.md#afk-zones) | `axiomessentials.afk.zone.manage` |
+| `/afk reload` | Reload the settings | `axiomessentials.admin` |
 
 ## Administration
 
@@ -73,8 +88,8 @@ The short alias is `/aess`.
 
 | Default | Permissions |
 | --- | --- |
-| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.homes.invite`, `axiomessentials.warps.use`, `axiomessentials.warps.create`, `axiomessentials.spawn.use`, `axiomessentials.back.use`, `axiomessentials.tpa.use`, `axiomessentials.tpa.here`, `axiomessentials.rtp.use`, `axiomessentials.kits.use` |
-| Operators | `axiomessentials.admin`, `axiomessentials.spawn.set`, `axiomessentials.back.death`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.kits.manage`, `axiomessentials.kits.commands`, `axiomessentials.kits.kit.<name>`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
+| Everyone | `axiomessentials.afk.top`, `axiomessentials.afk.particles`, `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.homes.invite`, `axiomessentials.warps.use`, `axiomessentials.warps.create`, `axiomessentials.spawn.use`, `axiomessentials.back.use`, `axiomessentials.tpa.use`, `axiomessentials.tpa.here`, `axiomessentials.rtp.use`, `axiomessentials.kits.use`, `axiomessentials.afk.use`, `axiomessentials.fly.time`, `axiomessentials.fly.pay`, `axiomessentials.fly.shop`, `axiomessentials.fly.trails` |
+| Operators | `axiomessentials.afk.staff`, `axiomessentials.afk.info`, `axiomessentials.afk.others`, `axiomessentials.afk.zone.manage`, `axiomessentials.admin`, `axiomessentials.spawn.set`, `axiomessentials.back.death`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.kits.manage`, `axiomessentials.kits.commands`, `axiomessentials.kits.kit.<name>`, `axiomessentials.fly.use`, `axiomessentials.fly.others`, `axiomessentials.fly.manage`, `axiomessentials.fly.bypass`, `axiomessentials.fly.speed`, `axiomessentials.fly.speed.others`, `axiomessentials.fly.trails.<name>`, `axiomessentials.heal.use`, `axiomessentials.heal.others`, `axiomessentials.feed.use`, `axiomessentials.feed.others`, `axiomessentials.afk.kick-exempt`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
 | Nobody | `axiomessentials.homes.edit.icon`, `axiomessentials.homes.edit.name`, `axiomessentials.warps.edit.icon`, `axiomessentials.warps.edit.name`, `axiomessentials.warps.edit.cost` |
 
 In the staff menus, `homes.manage` and `warps.manage` allow every edit without the single `edit` permissions.

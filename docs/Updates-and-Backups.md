@@ -8,6 +8,12 @@
 
 Your settings are kept; missing ones are added. Data from older versions (Homes YAML files and a `data.db` in the plugin's main folder) is imported once and the originals are kept.
 
+## Upgrade to 0.1.73
+
+1. If another plugin already provides `/fly`, `/flyspeed`, `/heal`, `/feed` or `/afk`, disable one of the two. In Essentials, use the file with the same name in `commands/`.
+2. Players become AFK after 5 minutes without activity, with a message to everyone. To change this, see [AFK settings](AFK.md#settings).
+3. Only operators can fly until you give [flight time](Flight.md) or `axiomessentials.fly.use`.
+
 ## Upgrade to 0.1.71
 
 If another plugin already provides `/kit` or `/kits`, disable one of the two. In Essentials, use `commands/kit.yml` and `commands/kits.yml`. There are no kits until you [create one](Kits.md#create-a-kit).

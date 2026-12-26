@@ -5,13 +5,17 @@ Files are in `plugins/AxiomEssentials/`:
 | File | Contents |
 | --- | --- |
 | `config.yml` | Database, language, message prefix, plugin name, startup logging |
-| `modules.yml` | Turn Homes, Warps, Teleports or Kits on and off |
+| `modules.yml` | Turn Homes, Warps, Teleports, Kits, Players, AFK or Flight on and off |
 | `modules/homes/config.yml` | Home limits, countdown, effects, disabled worlds |
 | `modules/warps/config.yml` | Sections, warp limits, countdown, effects, safe arrival, access per warp |
 | `modules/teleports/config.yml` | [Spawn, back, requests, random teleport](Teleports.md#settings), countdown and effects |
 | `modules/teleports/spawn.yml` | Position saved by `/setspawn` |
 | `modules/kits/config.yml` | [Kit settings](Kits.md#settings) |
 | `modules/kits/kits.yml` | Kits created in game |
+| `modules/flight/config.yml` | [Flight time, limits, speed, shop and trails](Flight.md#settings) |
+| `modules/players/config.yml` | [Heal and feed cooldowns](Players.md#settings) |
+| `modules/afk/config.yml` | [AFK times, kicks, particles and staff actions](AFK.md#settings) |
+| `modules/afk/zones.yml` | [AFK zones and rewards](AFK.md#afk-zones) |
 | `modules/homes/menus/`, `modules/warps/menus/`, `modules/kits/menus/` | Menu layouts and icons |
 | `menus/appearance.yml` | Name Style menu |
 | `commands/` | Enable a command, change its aliases or permission |

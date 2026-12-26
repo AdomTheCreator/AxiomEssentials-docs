@@ -5,7 +5,7 @@
 - Paper 26.3
 - Java 25
 - AxiomCore 0.1.44 or newer
-- Optional, only for paid warps: Vault **and** an economy plugin that registers with it
+- Optional, for paid warps, kit prices, flight time and trails, and AFK zone rewards in money: Vault **and** an economy plugin that registers with it
 
 ## Install
 
