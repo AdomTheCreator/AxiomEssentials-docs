@@ -8,6 +8,22 @@
 
 Your settings are kept; missing ones are added. Data from older versions (Homes YAML files and a `data.db` in the plugin's main folder) is imported once and the originals are kept.
 
+## Upgrade to 0.1.69
+
+1. If another plugin already provides `/rtp`, disable one of the two. In Essentials, use `commands/rtp.yml`.
+2. Check the distances under `rtp` in `modules/teleports/config.yml`. All players can use `/rtp` unless you remove `axiomessentials.rtp.use`.
+3. Teleports now use animated particles. To keep the previous circle, set both `animation` settings to `RING`. See [teleport animations](Configuration.md#teleport-animations).
+
+## Upgrade to 0.1.68
+
+If another plugin already provides `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny` or `/tptoggle`, disable one of the two. In Essentials, use the files in `commands/`. New settings are added to `modules/teleports/config.yml` at startup.
+
+## Upgrade to 0.1.67
+
+1. If another plugin already provides `/spawn`, `/setspawn` or `/back`, disable one of the two. In Essentials, use `teleports.enabled` in `modules.yml` or the files in `commands/`.
+2. Run `/setspawn` to choose the spawn.
+3. Give `axiomessentials.back.death` to players who may return to their death point. Operators already have it.
+
 ## Upgrade to 0.1.66
 
 1. Update AxiomCore to **0.1.44** together with Essentials. Older versions are refused at startup.

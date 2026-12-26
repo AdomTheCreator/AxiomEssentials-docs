@@ -38,7 +38,7 @@ Paid visits need Vault and an economy plugin.
 
 ## Safe arrival
 
-By default a warp needs a solid floor and two free blocks, both when it is created and when it is visited. Homes do not have this check.
+By default a warp needs something to stand on, room for the player and no harmful block such as lava or magma, both when it is created and when it is visited.
 
 ## Access per warp
 

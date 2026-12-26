@@ -5,9 +5,11 @@ Files are in `plugins/AxiomEssentials/`:
 | File | Contents |
 | --- | --- |
 | `config.yml` | Database, language, message prefix, plugin name, startup logging |
-| `modules.yml` | Turn Homes or Warps on and off |
+| `modules.yml` | Turn Homes, Warps or Teleports on and off |
 | `modules/homes/config.yml` | Home limits, countdown, effects, disabled worlds |
 | `modules/warps/config.yml` | Sections, warp limits, countdown, effects, safe arrival, access per warp |
+| `modules/teleports/config.yml` | [Spawn, back, requests, random teleport](Teleports.md#settings), countdown and effects |
+| `modules/teleports/spawn.yml` | Position saved by `/setspawn` |
 | `modules/homes/menus/`, `modules/warps/menus/` | Menu layouts and icons |
 | `menus/appearance.yml` | Name Style menu |
 | `commands/` | Enable a command, change its aliases or permission |
@@ -34,9 +36,36 @@ Restart the server after changing command aliases or permissions, the database c
 | `movement-tolerance` | `0.15` | Blocks a player can move during the countdown |
 | `disabled-worlds` | `[]` | Worlds where homes or warps cannot be created |
 | `cooldown-display` | Title on | Title, boss bar and chat message |
-| `visuals` | On | Sounds, particles and darkness |
+| `visuals` | On | Sounds, darkness and [teleport animations](#teleport-animations) |
 
-Homes and Warps have separate values.
+Homes, Warps and Teleports have separate values.
+
+## Teleport animations
+
+Particles move around the player during the countdown and again on arrival. Choose the shapes separately in the configuration of each module:
+
+- countdown: `visuals.teleport.particles.animation`, default `HELIX`
+- arrival: `visuals.teleport.arrival.particles.animation`, default `WAVE`
+
+| Animation | Shape |
+| --- | --- |
+| `RING` | A flat circle that turns |
+| `HELIX` | Two strands that climb around the player |
+| `VORTEX` | A wide circle at the feet that closes above the head |
+| `SPHERE` | A turning ball around the player |
+| `WAVE` | A circle that spreads along the ground |
+
+![The five animations at the start, middle and end of the countdown and on arrival](images/teleport-animations.png)
+
+| Setting, next to `animation` | Meaning |
+| --- | --- |
+| `type` | Minecraft particle, such as `END_ROD` or `PORTAL`. Particles that need extra data are not shown |
+| `count` | Particles in each frame, up to 64 in the countdown and 128 on arrival |
+| `radius` | Size of the shape in blocks |
+| `height` | Center of the shape above the feet |
+| `interval-ticks` | Ticks between frames, countdown only |
+
+Set `visuals.teleport.particles.enabled: false` to hide the countdown particles, or `visuals.teleport.enabled: false` to turn off all teleport effects. To get the previous look back, set both animations to `RING`.
 
 ## Menu mode
 

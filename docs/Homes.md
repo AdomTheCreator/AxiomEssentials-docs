@@ -19,7 +19,9 @@ Players only see the settings they are allowed to use. The same edits are availa
 
 ## Teleport
 
-The countdown is 3 seconds by default. Moving, taking damage or starting another home or warp teleport cancels it.
+The countdown is 3 seconds by default. Moving, taking damage or starting another teleport cancels it.
+
+If the home has become unsafe, you land on the closest safe place. See [safe arrival](Teleports.md#safe-arrival).
 
 ## Limits
 

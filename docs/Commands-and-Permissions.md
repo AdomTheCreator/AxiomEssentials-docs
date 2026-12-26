@@ -30,6 +30,21 @@
 | `/setwarp <name>`, `/delwarp <name>` | Create, move or delete a server warp | `axiomessentials.warps.manage` |
 | `/pwarp manage <player>` | Open a player's warps | `axiomessentials.warps.manage` |
 
+## Spawn, back, requests and random teleport
+
+| Command | Description | Permission |
+| --- | --- | --- |
+| `/spawn` | Teleport to the spawn | `axiomessentials.spawn.use` |
+| `/setspawn` | Set the spawn at your position | `axiomessentials.spawn.set` |
+| `/back` | Return to your last position | `axiomessentials.back.use` |
+| `/back death` | Return to your last death point | `axiomessentials.back.death` |
+| `/tpa <player>` | Ask to teleport to a player | `axiomessentials.tpa.use` |
+| `/tpahere <player>` | Ask a player to teleport to you | `axiomessentials.tpa.here` |
+| `/tpaccept [player]` | Accept a request | `axiomessentials.tpa.use` |
+| `/tpdeny [player]` | Deny a request | `axiomessentials.tpa.use` |
+| `/tptoggle [tpa\|tpahere]` | Stop or allow all requests to you, or one kind | `axiomessentials.tpa.use` |
+| `/rtp` | Teleport to a random safe place | `axiomessentials.rtp.use` |
+
 ## Administration
 
 The short alias is `/aess`.
@@ -45,8 +60,8 @@ The short alias is `/aess`.
 
 | Default | Permissions |
 | --- | --- |
-| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.warps.use`, `axiomessentials.warps.create` |
-| Operators | `axiomessentials.admin`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
+| Everyone | `axiomessentials.command`, `axiomessentials.homes.use`, `axiomessentials.homes.set`, `axiomessentials.homes.teleport`, `axiomessentials.warps.use`, `axiomessentials.warps.create`, `axiomessentials.spawn.use`, `axiomessentials.back.use`, `axiomessentials.tpa.use`, `axiomessentials.tpa.here`, `axiomessentials.rtp.use` |
+| Operators | `axiomessentials.admin`, `axiomessentials.spawn.set`, `axiomessentials.back.death`, `axiomessentials.homes.manage`, `axiomessentials.warps.manage`, `axiomessentials.homes.edit.style`, `axiomessentials.warps.edit.style`, `axiomessentials.appearance.*` |
 | Nobody | `axiomessentials.homes.edit.icon`, `axiomessentials.homes.edit.name`, `axiomessentials.warps.edit.icon`, `axiomessentials.warps.edit.name`, `axiomessentials.warps.edit.cost` |
 
 In the staff menus, `homes.manage` and `warps.manage` allow every edit without the single `edit` permissions.

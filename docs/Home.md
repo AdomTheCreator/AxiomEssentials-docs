@@ -1,8 +1,8 @@
 # AxiomEssentials documentation
 
-Homes, server warps and player warps for Minecraft Paper. AxiomEssentials is part of the **Axiom** suite and requires AxiomCore.
+Homes, warps, spawn, back, teleport requests and random teleport for Minecraft Paper. AxiomEssentials is part of the **Axiom** suite and requires AxiomCore.
 
-This documentation covers **0.1.66-SNAPSHOT** for **Paper 26.3, Java 25 and AxiomCore 0.1.44**.
+This documentation covers **0.1.69-SNAPSHOT** for **Paper 26.3, Java 25 and AxiomCore 0.1.44**.
 
 ## Start here
 
@@ -16,8 +16,9 @@ This documentation covers **0.1.66-SNAPSHOT** for **Paper 26.3, Java 25 and Axio
 | --- | --- |
 | [Homes](Homes.md) | Save, visit and customize homes; staff management |
 | [Warps](Warps.md) | Server warps, player warps, welcome messages and paid visits |
+| [Spawn, back, requests and random teleport](Teleports.md) | Server spawn, return points, `/tpa`, `/rtp` and safe arrival |
 | [Name styles](Name-Styles.md) | Colors, bold, italic, gradients and their permissions |
-| [Updates and backups](Updates-and-Backups.md) | Upgrade to 0.1.66, database and backups |
+| [Updates and backups](Updates-and-Backups.md) | Upgrade notes, database and backups |
 | [Troubleshooting](Troubleshooting.md) | Common messages and what to check |
 
 This is a development snapshot. Plugin source and JAR files are private.
